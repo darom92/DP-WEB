@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07061a">
+<meta name="robots" content="noindex">
+<title>Thank You - Your Request Is In</title>
+<style>
+  :root { --bg:#07061a; --card:#11102b; --accent:#ff3b1f; --accent-d:#d92a10; --text:#ffffff; --muted:#a9a8c7; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI', Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.6;
+         min-height:100vh; display:flex; flex-direction:column; }
+  a { color:var(--accent); text-decoration:none; }
+
+  header { display:flex; justify-content:center; align-items:center; padding:20px 6%; border-bottom:1px solid #1d1b3d; }
+  .logo { font-weight:900; font-size:18px; letter-spacing:1px; text-transform:uppercase; }
+  .logo span { color:var(--accent); }
+
+  main { flex:1; display:flex; align-items:center; justify-content:center; padding:60px 20px;
+         background:radial-gradient(circle at top, #3a0d05 0%, var(--bg) 65%); }
+  .card { max-width:560px; width:100%; text-align:center; background:var(--card); border:1px solid #2a2750;
+          border-radius:14px; padding:48px 36px; box-shadow:0 20px 60px rgba(255,59,31,.15); }
+  .check { width:72px; height:72px; margin:0 auto 24px; border-radius:50%; background:var(--accent);
+           display:flex; align-items:center; justify-content:center; font-size:36px; font-weight:900; color:#fff; }
+  h1 { font-size:38px; font-weight:900; text-transform:uppercase; line-height:1.1; margin-bottom:16px; }
+  h1 span { color:var(--accent); }
+  .lead { font-size:18px; color:#d8d7f0; margin-bottom:28px; }
+  .steps { list-style:none; text-align:left; margin:0 auto 28px; max-width:400px; }
+  .steps li { padding:10px 0 10px 34px; position:relative; color:var(--muted); font-size:16px; border-bottom:1px solid #1d1b3d; }
+  .steps li::before { content:"✔"; position:absolute; left:0; color:var(--accent); font-weight:900; }
+  .note { font-size:15px; color:var(--muted); }
+  .note strong { color:#fff; }
+  .contact { display:inline-block; margin-top:24px; padding:14px 28px; background:var(--accent); color:#fff;
+             border-radius:8px; font-weight:900; text-transform:uppercase; font-size:15px; letter-spacing:.5px; }
+  .contact:hover { background:var(--accent-d); }
+
+  footer { text-align:center; padding:24px 6%; color:#6d6b92; font-size:12px; border-top:1px solid #1d1b3d; }
+  footer p + p { margin-top:6px; }
+
+  @media (max-width:600px) {
+    h1 { font-size:30px; }
+    .card { padding:36px 22px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Lose<span>Weight</span> Guide</div>
+</header>
+
+<main>
+  <div class="card">
+    <div class="check">✓</div>
+    <h1>Thank <span>You!</span></h1>
+    <p class="lead">We've received your request. Your free guide is on its way to your inbox.</p>
+
+    <ul class="steps">
+      <li>Your details have been saved</li>
+      <li>Your guide will be sent to your email shortly</li>
+      <li>Check your inbox in the next 24 hours</li>
+    </ul>
+
+    <p class="note"><strong>Don't see it?</strong> Check your spam or promotions folder.</p>
+
+    <a class="contact" href="mailto:moradalimarketing@gmail.com">Contact Us</a>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 All rights reserved.</p>
+  <p>Results vary. Consult a healthcare professional before starting any new diet or exercise program.</p>
+</footer>
+
+</body>
+</html>
